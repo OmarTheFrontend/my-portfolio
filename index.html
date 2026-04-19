@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>John Doe Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>John Doe Portfolio</h1>
+        <p>Professional Web Developer</p>
+    </header>
+
+    <main class="container">
+        <section class="about-section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <figure class="profile-card">
+                    <img src="download.webp" alt="John Doe">
+                    <div class="social-icons">
+                        <span>🔵</span> <span>🔵</span> <span>🔴</span> <span>⚫</span>
+                    </div>
+                </figure>
+                <article class="bio">
+                    <p>Hello! I'm John Doe, a passionate web developer with over 5 years of experience in creating innovative digital solutions. I specialize in full-stack development and have a keen interest in modern web technologies.</p>
+                    <p>My journey in web development started during my college years, and since then I've been continuously learning and adapting to new technologies. I believe in writing clean, efficient code and creating user friendly interfaces.</p>
+                    <h3>Skills</h3>
+                    <ul class="skills-list">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>React.js</li>
+                        <li>Angular</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="experience-section">
+            <h2 class="section-title">Experience Timeline</h2>
+            <p class="table-caption">Professional Experience Overview</p>
+            <table class="exp-table">
+                <thead>
+                    <tr>
+                        <th>Company</th>
+                        <th>Logo</th>
+                        <th>Role</th>
+                        <th>Key Achievements</th>
+                        <th>Dates</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>TechCorp Solutions</td>
+                        <td><img src="download.webp" alt=""></td>
+                        <td>Senior Full Stack Developer</td>
+                        <td>
+                            <ul>
+                                <li>Lead development of web applications</li>
+                                <li>Mentor junior developers</li>
+                            </ul>
+                        </td>
+                        <td>Jan 2023 - Present</td>
+                    </tr>
+                    </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="5">Total Experience: 5+ years in web development</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section class="contact-section">
+            <h2 class="section-title">Contact Me</h2>
+            <p>Feel free to reach out to me using the form below. I'd love to hear from you!</p>
+            <form class="contact-form">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <div class="form-row">
+                        <label>First Name: * <input type="text" required></label>
+                        <label>Last Name: * <input type="text" required></label>
+                    </div>
+                    <div class="form-row">
+                        <label>Email Address: * <input type="email" required></label>
+                        <label>Phone Number: <input type="tel"></label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Project Details</legend>
+                    <label>Project Type: * <input type="text" required></label>
+                    <label>Project Description: * <textarea required></textarea></label>
+                    <div class="budget-section">
+                        <p>Budget Range:</p>
+                        <label><input type="radio" name="budget"> Under $5,000</label>
+                        <label><input type="radio" name="budget"> $5,000 - $10,000</label>
+                    </div>
+                </fieldset>
+                <div class="form-buttons">
+                    <button type="submit" class="btn-submit">Send Message</button>
+                    <button type="reset" class="btn-reset">Clear Form</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>
